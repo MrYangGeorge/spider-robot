@@ -20,6 +20,7 @@ This robot is not our original design.
 - Moved the ultrasonic sensor from pins 0/1 (the serial TX/RX pins) to A0/A1 so it no longer conflicts with Serial output.
 - Seeded the random turn direction from an unused analog pin (A5).
 - Worked through wiring and mechanical problems during assembly.
+
 ## Hardware
 
 - Arduino-compatible board
