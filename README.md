@@ -9,7 +9,7 @@ Team project, UC Irvine, March 2026.
 ## Hardware
 
 - Arduino-compatible board
-- 12 × SG90 micro servos (3 per leg: coxa, femur, tibia)
+- 12 micro servos (3 per leg: coxa, femur, tibia)
 - HC-SR04 ultrasonic sensor (Trig on A0, Echo on A1)
 - 3D-printed body and legs (PLA, printed on a Bambu Lab A1)
 
