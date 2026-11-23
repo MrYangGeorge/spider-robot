@@ -1,0 +1,5 @@
+.DS_Store
+__MACOSX/
+*.gcode
+*.gcode.3mf
+build/
