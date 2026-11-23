@@ -1,11 +1,25 @@
-# Autonomous Spider Robot
+# Spider Robot
 
-A four-legged walking robot with 12 servos and an HC-SR04 ultrasonic sensor. It walks forward, and when something is closer than 20 cm it steps back and turns left or right at random.
+Our build of an open-source four-legged spider robot: 12 micro servos and an HC-SR04 ultrasonic sensor. It walks forward, and when something is closer than 20 cm it steps back and turns left or right.
 
 Team project, UC Irvine, March 2026.
 
 ![Spider robot](images/spider-robot.jpg)
 
+## Credits
+
+This robot is not our original design.
+
+- **Design and code:** the printed parts, leg kinematics and walking gait come from Regis Hsu's open-source quadruped spider robot.
+- **Build guide:** we followed ROBOT Lk's spider robot build, which uses the same parts and servo layout.
+
+## What we did
+
+- 3D-printed the parts, then assembled and wired the robot.
+- Calibrated the servos so all four legs start from the same position.
+- Moved the ultrasonic sensor from pins 0/1 (the serial TX/RX pins) to A0/A1 so it no longer conflicts with Serial output.
+- Seeded the random turn direction from an unused analog pin (A5).
+- Worked through wiring and mechanical problems during assembly.
 ## Hardware
 
 - Arduino-compatible board
@@ -30,13 +44,3 @@ images/
 1. Install the **FlexiTimer2** and **NewPing** libraries (Arduino IDE → Library Manager).
 2. Upload `Position_Reset` first and attach the servo horns with every servo at 90°.
 3. Upload `Obstacle_Avoiding_Spider`. Open the Serial Monitor at 115200 baud to see start-up messages.
-
-## What we changed
-
-- Added obstacle avoidance: ultrasonic ping each step, then step back and turn a random direction when an obstacle is within 20 cm.
-- Moved the ultrasonic sensor from pins 0/1 (the serial TX/RX pins) to A0/A1 so it no longer conflicts with Serial output.
-- Seeded the random turn from an unused analog pin (A5).
-
-## Credits
-
-The leg kinematics, gait functions and printed part design are based on Regis Hsu's open-source quadruped spider robot. Obstacle avoidance and the pin changes above are our additions.
