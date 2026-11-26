@@ -10,7 +10,7 @@ Team project, UC Irvine, March 2026.
 
 This robot is not our original design.
 
-- **Design and code:** the printed parts, leg kinematics and walking gait come from Regis Hsu's open-source quadruped spider robot.
+- **Design and code:** the printed parts, leg kinematics and walking gait come from Regis Hsu's open-source quadruped spider robot: https://github.com/regishsu/SpiderRobot
 - **Build guide:** we followed ROBOT Lk's spider robot build, which uses the same parts and servo layout.
 
 ## What we did
